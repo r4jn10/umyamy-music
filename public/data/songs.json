@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "songs": [
     {
       "id": "20260130-both-001",
@@ -6948,6 +6948,258 @@
         "緑仙",
         "渚トラウト",
         "蝸堂みかる"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-001",
+      "title": "Loveit?",
+      "artist": "biz×ZERA",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 128,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=128",
+        "endSec": 276
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-002",
+      "title": "ルームNo.4",
+      "artist": "超学生",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 374,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=374",
+        "endSec": 609
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-003",
+      "title": "可愛いあの子が気にゐらない",
+      "artist": "なるみや",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 771,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=771",
+        "endSec": 967
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-004",
+      "title": "偏食",
+      "artist": "香椎モイミ",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 1166,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=1166",
+        "endSec": 1387
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-005",
+      "title": "シンデレラボーイ",
+      "artist": "Saucy Dog",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 1575,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=1575",
+        "endSec": 1805
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-006",
+      "title": "ずうっといっしょ！",
+      "artist": "キタニタツヤ",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 2005,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=2005",
+        "endSec": 2183
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-007",
+      "title": "阿吽のビーツ",
+      "artist": "羽生まゐご",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 2344,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=2344",
+        "endSec": 2548
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-008",
+      "title": "セレナーデ",
+      "artist": "なとり",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 2657,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=2657",
+        "endSec": 2874
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-009",
+      "title": "ド屑",
+      "artist": "なきそ",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 3068,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=3068",
+        "endSec": 3186
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-010",
+      "title": "ヲズワルド",
+      "artist": "煮ル果実",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 3369,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=3369",
+        "endSec": 3657
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-011",
+      "title": "分かっちゃいないね",
+      "artist": "monet",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 3775,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=3775",
+        "endSec": 4008
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
+      ]
+    },
+    {
+      "id": "20261203-3lv8p_CrHXQ-012",
+      "title": "プロポーズ",
+      "artist": "内緒のピアス",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "solo",
+      "youtube": {
+        "videoId": "3lv8p_CrHXQ",
+        "timestampSec": 4242,
+        "url": "https://www.youtube.com/watch?v=3lv8p_CrHXQ&t=4242",
+        "endSec": 4476
+      },
+      "streamDate": "2026-12-03",
+      "streamTitle": "水面まどか 歌枠",
+      "tags": [
+        "初配信"
       ]
     }
   ]
