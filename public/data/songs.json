@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-09",
   "songs": [
     {
       "id": "20260130-both-001",
@@ -7165,6 +7165,128 @@
       },
       "streamDate": "2026-12-03",
       "streamTitle": "【 歌枠 】重くて愛がぎっしり！そんな歌枠🎤  supported by DAM【 水面まどか / にじさんじ 】"
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-001",
+      "title": "帝国少女",
+      "artist": "R Sound Design",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 122,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=122",
+        "endSec": 374
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】",
+      "guests": [
+        "弦月藤士郎",
+        "綺沙良"
+      ]
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-002",
+      "title": "ファジーネーブル",
+      "artist": "Conton Candy",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 612,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=612",
+        "endSec": 852
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】"
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-003",
+      "title": "フィクサー",
+      "artist": "ぬゆり",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 2136,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=2136",
+        "endSec": 2378
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】",
+      "guests": [
+        "弦月藤士郎"
+      ]
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-004",
+      "title": "暗く黒く",
+      "artist": "ずっと真夜中でいいのに。",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 2941,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=2941",
+        "endSec": 3187
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】"
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-005",
+      "title": "Flamingo",
+      "artist": "米津玄師",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 3877,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=3877",
+        "endSec": 4072
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】",
+      "guests": [
+        "綺沙良"
+      ]
+    },
+    {
+      "id": "20261209-HUpuakdjfI0-006",
+      "title": "幽霊東京",
+      "artist": "Ayase",
+      "performers": [
+        "水面まどか"
+      ],
+      "category": "uta_waku",
+      "streamType": "collab",
+      "youtube": {
+        "videoId": "HUpuakdjfI0",
+        "timestampSec": 4313,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=4313",
+        "endSec": 4513
+      },
+      "streamDate": "2026-12-09",
+      "streamTitle": "【 コラボ歌枠 】おしゃれでカッコイイ曲が歌いたいオシャよ。🎤  supported by DAM【 水面まどか / にじさんじ 】",
+      "guests": [
+        "弦月藤士郎",
+        "綺沙良"
+      ]
     }
   ]
 }
