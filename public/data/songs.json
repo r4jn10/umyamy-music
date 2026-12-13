@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-13",
   "songs": [
     {
       "id": "20260130-both-001",
@@ -5374,7 +5374,7 @@
       "guests": [
         "戌亥とこ",
         "渚トラウト",
-        "白瀬いすみ"
+        "城瀬いすみ"
       ]
     },
     {
@@ -5395,7 +5395,7 @@
       "streamDate": "2026-09-30",
       "streamTitle": "【 コラボ歌枠 】ちょっと悪くてカッコイイ曲を歌いましょう👿🎤 supported by DAM【 水面まどか / にじさんじ 】",
       "guests": [
-        "白瀬いすみ"
+        "城瀬いすみ"
       ]
     },
     {
@@ -5520,7 +5520,7 @@
       "streamTitle": "【 コラボ歌枠 】ちょっと悪くてカッコイイ曲を歌いましょう👿🎤 supported by DAM【 水面まどか / にじさんじ 】",
       "guests": [
         "渚トラウト",
-        "白瀬いすみ"
+        "城瀬いすみ"
       ]
     },
     {
@@ -5543,7 +5543,7 @@
       "guests": [
         "戌亥とこ",
         "渚トラウト",
-        "白瀬いすみ"
+        "城瀬いすみ"
       ]
     },
     {
@@ -7238,8 +7238,8 @@
       "streamType": "collab",
       "youtube": {
         "videoId": "HUpuakdjfI0",
-        "timestampSec": 2941,
-        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=2941",
+        "timestampSec": 2939,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=2939",
         "endSec": 3187
       },
       "streamDate": "2026-12-09",
@@ -7256,8 +7256,8 @@
       "streamType": "collab",
       "youtube": {
         "videoId": "HUpuakdjfI0",
-        "timestampSec": 3877,
-        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=3877",
+        "timestampSec": 3875,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=3875",
         "endSec": 4072
       },
       "streamDate": "2026-12-09",
@@ -7277,8 +7277,8 @@
       "streamType": "collab",
       "youtube": {
         "videoId": "HUpuakdjfI0",
-        "timestampSec": 4313,
-        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=4313",
+        "timestampSec": 4311,
+        "url": "https://www.youtube.com/watch?v=HUpuakdjfI0&t=4311",
         "endSec": 4513
       },
       "streamDate": "2026-12-09",
